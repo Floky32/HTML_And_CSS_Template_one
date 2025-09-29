@@ -16,11 +16,6 @@ https://floky32.github.io/HTML_And_CSS_Template_one/
 - HTML5
 - CSS3 (flexbox/grid, custom properties)
 
-⚙️ How to run
-1. Clone the repo
-2. Open `index.html` in your browser
-3. (Optional) Customize colors with CSS variables in `styles.css` 🎨
-
 🧭 Navigation
 - Home 🏠
 - About 👋
