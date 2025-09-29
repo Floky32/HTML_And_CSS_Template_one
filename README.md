@@ -1,6 +1,6 @@
 # HTML_And_CSS_Template_one
 HTML And CSS Design one
-Visit the web site 
+Visit the web site now
 https://floky32.github.io/HTML_And_CSS_Template_one/
 
 
@@ -27,4 +27,3 @@ https://floky32.github.io/HTML_And_CSS_Template_one/
 - Great for portfolio pages, landing pages, or SaaS mockups
 - Clean, semantic markup that’s friendly to search engines
 
-📦 Project structure
