@@ -18,8 +18,9 @@ https://floky32.github.io/HTML_And_CSS_Template_one/
 
 🧭 Navigation
 - Home 🏠
-- About 👋
-- Projects 🗂️
+- Services🧰
+- Portfolio 🗂️
+- About⚡
 - Contact ✉️
 
 🌟 Why choose this project
