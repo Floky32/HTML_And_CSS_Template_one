@@ -25,6 +25,6 @@ https://floky32.github.io/HTML_And_CSS_Template_one/
 
 🌟 Why choose this project
 - Pure HTML & CSS, easy to learn and customize
-- Great for portfolio pages, landing pages, or SaaS mockups
+- Great for portfolio pages, landing pages
 - Clean, semantic markup that’s friendly to search engines
 
